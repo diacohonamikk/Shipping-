@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diaco Honamik | Export & Import</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">
+<img src="images/logo.png" alt="Diaco Honamik Logo">
+<h1>Diaco Honamik</h1>
+</div>
+
+<nav>
+<a href="#about">درباره</a>
+<a href="#services">خدمات</a>
+<a href="#destinations">کشورها</a>
+<a href="#contact">تماس</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-text">
+<h2>Global Export & Import Company</h2>
+<p>Diaco Honamik | International Trade Solutions</p>
+<a href="#contact" class="btn">ارتباط با ما</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>درباره شرکت</h2>
+<p>
+شرکت دیاکو هونامیک در حوزه صادرات و واردات بین‌المللی فعالیت دارد.
+ما در بازارهای جهانی از ایران تا دبی، چین، اروپا و آمریکا همکاری تجاری داریم.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section dark">
+<h2>خدمات ما</h2>
+
+<div class="grid">
+<div class="card">📦 صادرات کالا</div>
+<div class="card">🚢 حمل و نقل بین‌المللی</div>
+<div class="card">🏷 بسته‌بندی صادراتی</div>
+<div class="card">🤝 B2B Trading</div>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section">
+<h2>محصولات صادراتی</h2>
+
+<div class="grid">
+<div class="card">خرمای پیارم</div>
+<div class="card">خرمای مضافتی</div>
+<div class="card">پسته ایرانی</div>
+<div class="card">خشکبار</div>
+</div>
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations" class="section dark">
+<h2>بازارهای هدف صادراتی</h2>
+
+<div class="grid">
+
+<div class="card">🇦🇪 UAE (DAFZA / JAFZA)</div>
+<div class="card">🇨🇳 China (Guangzhou / Yiwu)</div>
+<div class="card">🇭🇰 Hong Kong</div>
+<div class="card">🇰🇷 Korea</div>
+<div class="card">🇹🇷 Turkey</div>
+<div class="card">🇷🇺 Russia</div>
+<div class="card">🇮🇹 Italy</div>
+<div class="card">🇩🇪 Germany</div>
+<div class="card">🇮🇶 Iraq</div>
+<div class="card">🇺🇸 USA</div>
+
+</div>
+</section>
+
+<!-- WHY US -->
+<section class="section">
+<h2>چرا دیاکو هونامیک؟</h2>
+<ul>
+<li>✔ ارتباط مستقیم با بازار جهانی</li>
+<li>✔ قیمت رقابتی صادراتی</li>
+<li>✔ ارسال سریع به دبی و اروپا</li>
+<li>✔ تجربه در تجارت بین‌الملل</li>
+</ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section dark">
+<h2>تماس با ما</h2>
+
+<div class="contact-box">
+<p>📍 تهران: جردن، خیابان سلطانی، پلاک ۱۸</p>
+<p>📍 دبی: DAFZA / JAFZA</p>
+<p>📞 09123167391</p>
+
+<a class="whatsapp" href="https://wa.me/989123167391" target="_blank">
+📱 WhatsApp
+</a>
+
+</div>
+</section>
+
+<!-- MAP -->
+<section class="section">
+<h2>موقعیت</h2>
+<iframe
+src="https://www.google.com/maps?q=Tehran Jordan&output=embed"
+></iframe>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Diaco Honamik | All Rights Reserved
+</footer>
+
+</body>
+</html>
